@@ -56,7 +56,7 @@ Please note this documentation assumes you already have `uv` and `Git` installed
    git clone git@github.com:YOUR_NAME/Koppaidex.git
    ```
 
-3. Navigate into the project directory and install Just if it is not already available:
+3. Navigate into the project directory and install [`Just`](https://just.systems/) if it is not already available:
 
    ```bash
    cd Koppaidex
